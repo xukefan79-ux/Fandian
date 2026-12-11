@@ -1,0 +1,242 @@
+[
+  {
+    "id": "020",
+    "food": "苹果",
+    "grams": 170,
+    "split": "reference",
+    "sha256": "b52cbdeab61698d6f4c0548315c67f40106a9cfd35ba1ccdb28fb8943abd1e16",
+    "asset": "weighed/panel/020.jpg",
+    "box": [
+      0.124,
+      0.596,
+      0.268,
+      0.828
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "024",
+    "food": "苹果",
+    "grams": 132,
+    "split": "reference",
+    "sha256": "d87dcdaef8864e2c0e08c9115b4c3779eef387d02479675dbee3ff07895dc3ce",
+    "asset": "weighed/panel/024.jpg",
+    "box": [
+      0.668,
+      0.576,
+      0.864,
+      0.72
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "029",
+    "food": "苹果",
+    "grams": 184,
+    "split": "holdout",
+    "sha256": "95913baf544d3b904e33cc04fb66ddec29287fcfd4d85447157362cc9e955fc8",
+    "asset": "weighed/panel/029.jpg",
+    "box": [
+      0.692,
+      0.0,
+      0.9,
+      0.18
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "033",
+    "food": "苹果",
+    "grams": 161,
+    "split": "holdout",
+    "sha256": "7903bcab3b61ba11c4cb9093116305f7596487c5f28cd1d175da9dfa3fb4e98b",
+    "asset": "weighed/panel/033.jpg",
+    "box": [
+      0.772,
+      0.232,
+      0.932,
+      0.444
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "034",
+    "food": "苹果",
+    "grams": 172,
+    "split": "holdout",
+    "sha256": "88a1184580e00f7623c2316661effa37f18ab75ce03670f171f0b08c6776dda8",
+    "asset": "weighed/panel/034.jpg",
+    "box": [
+      0.664,
+      0.02,
+      0.828,
+      0.244
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "037",
+    "food": "苹果",
+    "grams": 205,
+    "split": "holdout",
+    "sha256": "6a4feb9110f30ce3648196fce8ab6c773795095b669292e04413445bde8ea870",
+    "asset": "weighed/panel/037.jpg",
+    "box": [
+      0.252,
+      0.304,
+      0.488,
+      0.496
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "004",
+    "food": "香蕉",
+    "grams": 116,
+    "split": "reference",
+    "sha256": "f2b210609e4f34bd189abfb1b1babe30d8a2c810af761476dbdd2056b60a1bba",
+    "asset": "weighed/panel/004.jpg",
+    "box": [
+      0.14,
+      0.112,
+      0.584,
+      0.528
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "031",
+    "food": "香蕉",
+    "grams": 232,
+    "split": "reference",
+    "sha256": "5316d566722beb1ceeda82ac0cd3fdd82e984be35dfcfaa4c40cbcf4f71a5836",
+    "asset": "weighed/panel/031.jpg",
+    "box": [
+      0.112,
+      0.544,
+      0.496,
+      0.824
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "038",
+    "food": "香蕉",
+    "grams": 164,
+    "split": "holdout",
+    "sha256": "1287acc9b230c8c887b69b9045f08b1c14725524a0c8a8480443ab0d35d99d01",
+    "asset": "weighed/panel/038.jpg",
+    "box": [
+      0.58,
+      0.64,
+      0.828,
+      0.992
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "057",
+    "food": "香蕉",
+    "grams": 221,
+    "split": "holdout",
+    "sha256": "7f3045dcf44a3df213d9b8b2ae20d8367deac001a1ba2057fba55c740766cc66",
+    "asset": "weighed/panel/057.jpg",
+    "box": [
+      0.68,
+      0.084,
+      0.996,
+      0.54
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "088",
+    "food": "香蕉",
+    "grams": 126,
+    "split": "holdout",
+    "sha256": "9b730913fe0b9d1735f3ef3defc9e4c7cdb21c6cb07774682283b0fa570b621c",
+    "asset": "weighed/panel/088.jpg",
+    "box": [
+      0.74,
+      0.66,
+      0.94,
+      0.996
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "092",
+    "food": "香蕉",
+    "grams": 132,
+    "split": "holdout",
+    "sha256": "719c38209d3196eb54be69d12abf73d777bd9ea1451bc6b508f71eb1bdfdc5f5",
+    "asset": "weighed/panel/092.jpg",
+    "box": [
+      0.0,
+      0.092,
+      0.076,
+      0.42
+    ],
+    "visibility": "mostly occluded"
+  },
+  {
+    "id": "089",
+    "food": "米饭",
+    "grams": 236,
+    "split": "reference",
+    "sha256": "29da15de4a3b0b1b1c37c7b76a6bde2d5e35897e32949b082ce3b60af3ac0abc",
+    "asset": "weighed/tray-089.jpg",
+    "box": [
+      0.192,
+      0.104,
+      0.596,
+      0.424
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "109",
+    "food": "米饭",
+    "grams": 174,
+    "split": "reference",
+    "sha256": "0d71eacca64b8c0ef4ad0a2671a783618a4461a885dc6c6bf22cab725ae65a92",
+    "asset": "weighed/tray-109.jpg",
+    "box": [
+      0.508,
+      0.332,
+      0.84,
+      0.596
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "017",
+    "food": "米饭",
+    "grams": 210,
+    "split": "holdout",
+    "sha256": "0a123ac5c10df121293ea9485c064eeeb4ff49433ff694921b64b877d33d72a1",
+    "asset": "weighed/panel/017.jpg",
+    "box": [
+      0.056,
+      0.264,
+      0.884,
+      0.772
+    ],
+    "visibility": "visible"
+  },
+  {
+    "id": "090",
+    "food": "米饭",
+    "grams": 213,
+    "split": "holdout",
+    "sha256": "62dfce27d76e21e5a72c424e3cdaa3ac9605923a629a898f31c28d6b91fdecd7",
+    "asset": "weighed/tray-090.jpg",
+    "box": [
+      0.124,
+      0.116,
+      0.6,
+      0.44
+    ],
+    "visibility": "visible"
+  }
+]

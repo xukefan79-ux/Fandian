@@ -1,0 +1,20 @@
+[Unit]
+Description=Campus meals Spring Boot API
+After=network-online.target mysql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=true
+WorkingDirectory=/opt/campus-meals
+EnvironmentFile=/etc/campus-meals/service.env
+ExecStart=/usr/bin/java -Xms96m -Xmx384m -jar /opt/campus-meals/campus-meals.jar
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

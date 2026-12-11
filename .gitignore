@@ -1,0 +1,12 @@
+.DS_Store
+android/local.properties
+android/.gradle/
+android/.idea/
+android/**/build/
+server/target/
+*.env
+交付/
+
+.env*
+__pycache__/
+*.pyc

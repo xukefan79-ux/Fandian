@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">这顿吃啥</string>
+    <style name="Theme.Fandian" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F8F7F1</item>
+        <item name="android:colorAccent">#285B46</item>
+    </style>
+</resources>

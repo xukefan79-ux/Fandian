@@ -1,0 +1,25 @@
+Crops of images 089, 090 and 109 from GT_Mensa_2025.
+T. Marchetti, S. Capezzone, G. Esposito, M. De Spirito and M. Maulucci,
+Benchmarking Open-Source Vision-Language Models for Food Image Recognition
+and Portion Size Estimation, Nutrients (2026), doi:10.3390/nu18213582.
+Source and labels: https://github.com/Metabolic-Intelligence-Lab/vlm-food-benchmark
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Original images cropped to the rice dish and recompressed.
+Not food from Xibei Minzu University, not weighed by the application author.
+
+tray-090.jpg is the complete, unmodified resized image 090 from the same dataset
+and CC BY 4.0 license. Reference labels include rice with oil/parmesan (213 g),
+carrots and potatoes (166 g), cauliflower/potato/spinach (127 g), apple (179 g)
+and bread (57 g).
+tray-089.jpg and tray-109.jpg are complete unmodified resized images from
+the same source and license, used for additional whole-tray checks.
+
+panel/*.jpg are additional unmodified resized photographs from the above CC BY 4.0 dataset,
+repository revision d715df0c0debe65da805618431e67f6d0fa01c71. The supplied grams are
+from structured_food_labels.csv. Each panel.json row names its source photo, SHA-256,
+category translation, reference/holdout split and manually annotated normalized bounding
+box. These annotations were made for the app evaluation before viewing its predictions.
+The first six distinct apple photographs and the first six banana photographs, ordered by
+dataset ID, are included. The first two per fruit are calibration examples. The published
+rice examples 089 and 109 are calibration examples, with 017 and 090 held out. Image
+092 shows only part of its labelled banana at the left edge. It remains in the evaluation.

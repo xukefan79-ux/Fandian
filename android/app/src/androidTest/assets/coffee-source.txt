@@ -1,0 +1,2 @@
+coffee.png • Rachel Michetti, CC0 • scikit-image 0.24, skimage.data.coffee()
+https://scikit-image.org/docs/0.24.x/api/skimage.data.html#skimage.data.coffee
